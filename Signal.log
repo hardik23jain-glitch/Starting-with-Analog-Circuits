@@ -1,0 +1,24 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\Slim-5\Downloads\Electrothon'26\Electrothon_26\Signal.net
+Start Time: Fri Jul 10 21:10:38 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Compress1stOrder = true
+Compress2ndOrder = true
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 7.623 seconds.
+
+Files loaded:
+C:\Users\Slim-5\Downloads\Electrothon'26\Electrothon_26\Signal.net
+C:\Users\Slim-5\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Slim-5\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Slim-5\Downloads\Electrothon'26\Electrothon_26\freq.lib
+C:\Users\Slim-5\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\Slim-5\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
